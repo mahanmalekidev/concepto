@@ -29,7 +29,7 @@ export default function Header() {
                 <div className="search row-span-1 col-span-2 mt-4 block lg:hidden">
                     <Link href={"/search"}>
                         <div className="search-bar p-2 bg-gray-200 rounded-xl flex cursor-text">
-                            <Image src="/search.svg" width={24} height={24} className="ml-2" />
+                            <Image src="/search.svg" width={24} height={24} className="ml-2" alt="search icon" />
                             <span className="text-gray-500">جستجو برای کسب و کار</span>
                         </div>
                     </Link>
