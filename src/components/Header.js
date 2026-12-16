@@ -21,7 +21,7 @@ export default function Header() {
                         <Image src="/bolt.svg" width={24} height={24} alt="bolt icon"/>
                         <span className="text-white hidden lg:block">رایگان شروع کن!</span>
                     </Link>
-                    <Link href={"/get-started"} className="bg-white flex justify-center items-center gap-2 p-1.5 lg:px-4 lg:py-3 rounded-xl mr-4 border-black border">
+                    <Link href={"/auth"} className="bg-white flex justify-center items-center gap-2 p-1.5 lg:px-4 lg:py-3 rounded-xl mr-4 border-black border">
                         <Image src="/login.svg" width={24} height={24} alt="login icon"/>
                         <span className="text-black hidden lg:block">ورود/ثبت نام</span>
                     </Link>
