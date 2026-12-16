@@ -6,23 +6,23 @@ export default function Header() {
         <header className="p-6 grid grid-rows-2 justify-center">
             <div className="grid grid-cols-2 lg:grid-cols-6 items-center justify-center" id="top-header">
                 <div className="logo ml-6">
-                    <Image src="/logo.svg" width={200} height={24} />
+                    <Image src="/logo.svg" width={200} height={24} alt="concepto logo"/>
                 </div>
                 <div className="search col-span-2 hidden lg:block">
                     <Link href={"/search"}>
                         <div className="search-bar p-2 bg-gray-200 rounded-xl flex cursor-text">
-                            <Image src="/search.svg" width={24} height={24} className="ml-2" />
+                            <Image src="/search.svg" width={24} height={24} className="ml-2" alt="search icon" />
                             <span className="text-gray-500">جستجو برای کسب و کار</span>
                         </div>
                     </Link>
                 </div>
                 <div className="header-button lg:col-span-3 flex justify-end">
                     <Link href={"/get-started"} className="bg-blue-600 flex justify-center items-center gap-2 p-1.5 lg:px-4 lg:py-3 rounded-xl">
-                        <Image src="/bolt.svg" width={24} height={24} />
+                        <Image src="/bolt.svg" width={24} height={24} alt="bolt icon"/>
                         <span className="text-white hidden lg:block">رایگان شروع کن!</span>
                     </Link>
                     <Link href={"/get-started"} className="bg-white flex justify-center items-center gap-2 p-1.5 lg:px-4 lg:py-3 rounded-xl mr-4 border-black border">
-                        <Image src="/login.svg" width={24} height={24} />
+                        <Image src="/login.svg" width={24} height={24} alt="login icon"/>
                         <span className="text-black hidden lg:block">ورود/ثبت نام</span>
                     </Link>
                 </div>
