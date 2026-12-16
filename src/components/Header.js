@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export default function Header() {
     return (
-        <header className="p-6 grid grid-rows-2 justify-center">
+        <header className="p-6 grid lg:grid-rows-2 justify-center">
             <div className="grid grid-cols-2 lg:grid-cols-6 items-center justify-center" id="top-header">
                 <div className="logo ml-6">
                     <Image src="/logo.svg" width={200} height={24} alt="concepto logo"/>
