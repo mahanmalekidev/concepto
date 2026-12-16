@@ -30,3 +30,35 @@ body {
   font-family: "iransans-regular";
   background-color: #FFF;
 }
+
+/* Hero Section */
+#hero-heading::before {
+  content: "";
+  width: 160px;
+  height: 160px;
+  background: #0c5ab4;
+  position: absolute;
+  top: 160px;
+  filter: blur(140px);
+}
+
+#hero-heading::after {
+  content: "";
+  width: 240px;
+  height: 160px;
+  background: #186ed1;
+  position: absolute;
+  bottom: 160px;
+  left: 0;
+  filter: blur(140px);
+}
+
+@media screen and (max-width: 768px) {
+  #hero-heading::before {
+  background: #00000000;
+}
+
+#hero-heading::after {
+  background: #00000000;
+}
+}
