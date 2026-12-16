@@ -11,7 +11,7 @@ export default function RootLayout({ children }) {
       lang="fa-IR"
       dir="rtl"
     >
-      <body>
+      <body className="selection:bg-blue-100 selection:text-blue-500">
         {children}
       </body>
     </html>
